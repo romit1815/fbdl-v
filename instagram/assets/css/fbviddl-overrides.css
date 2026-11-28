@@ -1,0 +1,717 @@
+/* Shared FBviddl visual language for the Instagram tools. */
+:root {
+  --accent-primary: #1877f2;
+  --accent-primary-hover: #1464cc;
+  --accent-secondary: #0f5ec9;
+  --accent-secondary-hover: #124ea3;
+  --accent-soft: #eff6ff;
+  --status-info-bg: #eff6ff;
+  --status-info-border: #bfdbfe;
+  --status-info-text: #1d4ed8;
+}
+
+body.instagram-page {
+  background:
+    radial-gradient(ellipse 78% 430px at 50% 7%, rgba(218, 235, 255, 0.72), transparent 100%),
+    radial-gradient(ellipse 58% 480px at 7% 48%, rgba(232, 243, 255, 0.58), transparent 100%),
+    radial-gradient(ellipse 64% 520px at 94% 78%, rgba(225, 239, 255, 0.55), transparent 100%),
+    #fff;
+  color: #0f172a;
+}
+
+.instagram-page .site-header {
+  background: rgba(255, 255, 255, 0.96);
+  border-bottom-color: #e2e8f0;
+}
+
+.instagram-page .header-inner {
+  min-height: 62px;
+  gap: 18px;
+}
+
+@media (min-width: 980px) {
+  .instagram-page .header-inner {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+    gap: 16px;
+  }
+
+  .instagram-page .brand-link {
+    justify-self: start;
+  }
+
+  .instagram-page .primary-nav {
+    justify-self: center;
+    gap: 14px;
+  }
+
+  .instagram-page .ig-header-cta,
+  .instagram-page .nav-toggle {
+    justify-self: end;
+  }
+}
+
+.instagram-page .brand-link {
+  gap: 8px;
+  color: #0f172a;
+  font-size: 1.18rem;
+  font-weight: 800;
+}
+
+.instagram-page .brand-link img {
+  width: 34px;
+  height: 34px;
+}
+
+.instagram-page .primary-nav {
+  gap: 16px;
+}
+
+.instagram-page .primary-nav a {
+  color: #172033;
+  font-size: 0.78rem;
+}
+
+.instagram-page .primary-nav a:hover,
+.instagram-page .primary-nav a[aria-current='page'] {
+  color: #1877f2;
+  border-bottom-color: #1877f2;
+}
+
+.instagram-page .ig-header-cta {
+  display: inline-flex;
+  align-items: center;
+  padding: 7px 10px;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  background: #fff;
+  color: #64748b;
+  font-size: 0.75rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.instagram-page .ig-header-cta:hover {
+  border-color: #bfdbfe;
+  color: #1877f2;
+}
+
+.instagram-page .hero-section {
+  padding: 50px 0 35px;
+  border-bottom-color: #dce8f7;
+  background: transparent;
+}
+
+.instagram-page .hero-header h1 {
+  font-size: clamp(2.4rem, 4.5vw, 3.25rem);
+  font-weight: 800;
+  letter-spacing: -0.05em;
+}
+
+.instagram-page .ig-title-accent {
+  color: #1877f2;
+}
+
+.instagram-page .hero-header p {
+  max-width: 930px;
+  font-size: 1.1rem;
+  line-height: 1.55;
+}
+
+.instagram-page .downloader-shell {
+  max-width: 990px;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.instagram-page .tool-tabs {
+  max-width: 850px;
+  margin: 0 auto 18px;
+  border-color: #e2e8f0;
+  background: rgba(248, 250, 252, 0.86);
+}
+
+.instagram-page .tool-tab.is-active,
+.instagram-page .tool-tab[aria-selected='true'] {
+  color: #1877f2;
+}
+
+.instagram-page .input-row {
+  gap: 12px;
+}
+
+.instagram-page .url-input-wrap {
+  min-height: 60px;
+  border-color: #d7dfea;
+  border-radius: 16px;
+  box-shadow: 0 3px 8px rgba(15, 23, 42, 0.06);
+}
+
+.instagram-page .url-input-wrap:focus-within {
+  border-color: #1877f2;
+  box-shadow: 0 0 0 3px rgba(24, 119, 242, 0.14);
+}
+
+.instagram-page .btn-primary {
+  min-height: 60px;
+  border-radius: 15px;
+  background: #1877f2;
+  box-shadow: 0 5px 14px rgba(24, 119, 242, 0.2);
+}
+
+.instagram-page .btn-primary:hover {
+  background: #1464cc;
+}
+
+.instagram-page .section--subtle {
+  background: rgba(239, 246, 255, 0.64);
+}
+
+.instagram-page .section-header h2 {
+  letter-spacing: -0.04em;
+}
+
+.instagram-page .site-footer {
+  border-top-color: #dce5ef;
+  background: rgba(255, 255, 255, 0.96);
+}
+
+.instagram-page .footer-bottom {
+  border-top-color: #e2e8f0;
+}
+
+@media (max-width: 979px) {
+  .instagram-page .ig-header-cta {
+    display: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .instagram-page .hero-section {
+    padding: 34px 0 25px;
+  }
+
+  .instagram-page .hero-header h1 {
+    font-size: 2.2rem;
+  }
+
+  .instagram-page .hero-header p {
+    font-size: 0.98rem;
+  }
+}
+
+/* Instagram homepage sections follow the Facebook homepage layout. */
+.instagram-page.home-page .content-sections.home-content {
+  width: 100%;
+  max-width: 1200px;
+  gap: 58px;
+  padding: 58px 28px 0;
+}
+
+.instagram-page.home-page .home-section-heading {
+  display: block;
+  margin: 0 auto 24px;
+  text-align: center;
+}
+
+.instagram-page.home-page .section-title {
+  margin: 0;
+  color: #0f172a;
+  font-size: clamp(1.7rem, 2.5vw, 2.15rem);
+  font-weight: 800;
+  letter-spacing: -0.04em;
+}
+
+.instagram-page.home-page .section-meta {
+  margin: 4px 0 0;
+  color: #58657b;
+  font-size: 1rem;
+}
+
+.instagram-page.home-page .home-accent {
+  color: #1877f2;
+}
+
+.instagram-page.home-page .home-steps-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 30px;
+  margin: 48px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.instagram-page.home-page .home-steps-grid li {
+  position: relative;
+  min-height: 325px;
+  padding: 52px 23px 20px;
+  overflow: visible;
+  border: 2px solid #dce9f8;
+  border-radius: 24px;
+  background: #fff;
+  box-shadow: 0 14px 28px rgba(24, 119, 242, 0.045);
+  text-align: center;
+}
+
+.instagram-page.home-page .home-steps-grid li:not(:last-child)::after {
+  position: absolute;
+  top: 47%;
+  right: -24px;
+  z-index: 1;
+  color: #1877f2;
+  content: "→";
+  font-size: 1.45rem;
+}
+
+.instagram-page.home-page .step-number {
+  position: absolute;
+  top: -30px;
+  left: 50%;
+  display: grid;
+  width: 70px;
+  height: 70px;
+  place-items: center;
+  transform: translateX(-50%);
+  border: 7px solid #fff;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 8px 20px rgba(24, 119, 242, 0.13);
+  color: #1877f2;
+  font-size: 1.7rem;
+  font-weight: 800;
+}
+
+.instagram-page.home-page .step-title {
+  margin: 0;
+  color: #0f172a;
+  font-size: 1.12rem;
+}
+
+.instagram-page.home-page .step-desc {
+  max-width: 280px;
+  min-height: 48px;
+  margin: 7px auto 0;
+  color: #59667f;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.instagram-page.home-page .step-visual {
+  display: grid;
+  height: 112px;
+  max-width: 230px;
+  place-items: center;
+  margin: 18px auto 0;
+  overflow: hidden;
+  border-radius: 16px;
+  background: linear-gradient(140deg, #f4f8ff, #e9f3ff);
+}
+
+.instagram-page.home-page .step-visual img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.instagram-page.home-page .home-tools-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.instagram-page.home-page .download-choice-card {
+  display: flex;
+  min-height: 190px;
+  align-items: center;
+  gap: 9px;
+  padding: 18px 14px;
+  border: 1px solid #dce8f6;
+  border-radius: 17px;
+  background: #fff;
+  box-shadow: 0 3px 10px rgba(15, 23, 42, 0.025);
+  text-decoration: none;
+}
+
+.instagram-page.home-page .download-choice-card:hover {
+  border-color: #a9cbf6;
+  box-shadow: 0 8px 22px rgba(24, 119, 242, 0.09);
+}
+
+.instagram-page.home-page .choice-copy {
+  min-width: 0;
+  flex: 1;
+}
+
+.instagram-page.home-page .choice-copy h3 {
+  margin: 0;
+  color: #0f172a;
+  font-size: 0.98rem;
+  line-height: 1.3;
+}
+
+.instagram-page.home-page .choice-copy p {
+  margin: 7px 0 0;
+  color: #59667f;
+  font-size: 0.8rem;
+  line-height: 1.45;
+}
+
+.instagram-page.home-page .tool-link-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: 12px;
+  color: #1877f2;
+  font-size: 0.75rem;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.instagram-page.home-page .choice-art {
+  display: grid;
+  width: 72px;
+  flex: 0 0 72px;
+  place-items: center;
+}
+
+.instagram-page.home-page .choice-art svg {
+  width: 100%;
+  height: auto;
+  filter: drop-shadow(0 4px 5px rgba(32, 90, 160, 0.12));
+}
+
+.instagram-page.home-page .home-save-info .home-section-heading {
+  margin-bottom: 23px;
+}
+
+.instagram-page.home-page .save-info-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.instagram-page.home-page .link-type-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.instagram-page.home-page .save-info-grid article {
+  padding: 22px 20px;
+  border: 1px solid #e0e5ed;
+  border-radius: 17px;
+  background: #fff;
+}
+
+.instagram-page.home-page .save-info-grid h3 {
+  margin: 0;
+  color: #0f172a;
+  font-size: 1.05rem;
+}
+
+.instagram-page.home-page .save-info-grid p {
+  margin: 10px 0 0;
+  color: #59667f;
+  font-size: 0.94rem;
+  line-height: 1.6;
+}
+
+.instagram-page.home-page .save-info-grid a {
+  display: inline-block;
+  margin-top: 13px;
+  color: #1877f2;
+  font-size: 0.88rem;
+  font-weight: 700;
+}
+
+.instagram-page.home-page .save-info-note {
+  max-width: 1040px;
+  margin: 20px auto 0;
+  color: #59667f;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  text-align: center;
+}
+
+.instagram-page.home-page .home-tips {
+  max-width: 950px;
+  margin: 0 auto;
+}
+
+.instagram-page.home-page .home-tips .section-title {
+  margin-bottom: 24px;
+}
+
+.instagram-page.home-page .tip-copy h3 {
+  margin: 21px 0 0;
+  color: #0f172a;
+  font-size: 1.1rem;
+}
+
+.instagram-page.home-page .tip-copy h3:first-child {
+  margin-top: 0;
+}
+
+.instagram-page.home-page .tip-copy p {
+  margin: 7px 0 0;
+  color: #59667f;
+  font-size: 0.98rem;
+  line-height: 1.65;
+}
+
+.instagram-page.home-page .home-faq {
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.instagram-page.home-page .home-faq .home-section-heading {
+  margin-bottom: 30px;
+}
+
+.instagram-page.home-page .home-faq .faq-list {
+  margin-top: 0;
+}
+
+/* Three-step guide shared by the Instagram download pages. */
+.instagram-page .ig-steps-section {
+  padding: 42px 0;
+  border-bottom: 1px solid #dce8f7;
+  background: transparent;
+}
+
+.instagram-page .ig-steps-header {
+  max-width: 760px;
+  margin: 0 auto 42px;
+  text-align: center;
+}
+
+.instagram-page .ig-steps-header h2 {
+  margin-bottom: 8px;
+  color: #0f172a;
+  font-size: clamp(1.6rem, 2.7vw, 2.1rem);
+  letter-spacing: -0.04em;
+}
+
+.instagram-page .ig-steps-header p {
+  color: #58657b;
+  line-height: 1.55;
+}
+
+.instagram-page .ig-steps-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.instagram-page .ig-step-card {
+  position: relative;
+  min-height: 310px;
+  padding: 52px 22px 20px;
+  border: 2px solid #dce9f8;
+  border-radius: 22px;
+  background: #fff;
+  box-shadow: 0 14px 28px rgba(24, 119, 242, 0.045);
+  text-align: center;
+}
+
+.instagram-page .ig-step-card:not(:last-child)::after {
+  position: absolute;
+  top: 46%;
+  right: -24px;
+  z-index: 1;
+  color: #1877f2;
+  content: "→";
+  font-size: 1.45rem;
+}
+
+.instagram-page .ig-step-number {
+  position: absolute;
+  top: -30px;
+  left: 50%;
+  display: grid;
+  width: 68px;
+  height: 68px;
+  place-items: center;
+  transform: translateX(-50%);
+  border: 7px solid #fff;
+  border-radius: 50%;
+  background: #1877f2;
+  box-shadow: 0 8px 20px rgba(24, 119, 242, 0.16);
+  color: #fff;
+  font-size: 1.6rem;
+  font-weight: 800;
+}
+
+.instagram-page .ig-step-title {
+  margin: 0;
+  color: #0f172a;
+  font-size: 1.08rem;
+  line-height: 1.35;
+}
+
+.instagram-page .ig-step-copy {
+  max-width: 290px;
+  min-height: 54px;
+  margin: 8px auto 0;
+  color: #59667f;
+  font-size: 0.92rem;
+  line-height: 1.5;
+}
+
+.instagram-page .ig-step-visual {
+  display: grid;
+  height: 112px;
+  max-width: 230px;
+  place-items: center;
+  margin: 18px auto 0;
+  overflow: hidden;
+  border-radius: 16px;
+  background: linear-gradient(140deg, #f4f8ff, #e9f3ff);
+}
+
+.instagram-page .ig-step-visual img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+@media (max-width: 960px) {
+  .instagram-page.home-page .home-tools-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 760px) {
+  .instagram-page .ig-steps-section {
+    padding: 34px 0;
+  }
+
+  .instagram-page .ig-steps-header {
+    margin-bottom: 38px;
+  }
+
+  .instagram-page .ig-steps-grid {
+    grid-template-columns: 1fr;
+    gap: 42px;
+  }
+
+  .instagram-page .ig-step-card {
+    min-height: 290px;
+  }
+
+  .instagram-page .ig-step-card:not(:last-child)::after {
+    top: auto;
+    right: auto;
+    bottom: -35px;
+    left: 50%;
+    content: "↓";
+    transform: translateX(-50%);
+  }
+
+  .instagram-page.home-page .home-content {
+    gap: 43px;
+    padding: 42px 16px 0;
+  }
+
+  .instagram-page.home-page .home-steps-grid {
+    grid-template-columns: 1fr;
+    gap: 44px;
+  }
+
+  .instagram-page.home-page .home-steps-grid li {
+    min-height: 300px;
+  }
+
+  .instagram-page.home-page .home-steps-grid li:not(:last-child)::after {
+    top: auto;
+    right: auto;
+    bottom: -37px;
+    left: 50%;
+    content: "↓";
+    transform: translateX(-50%);
+  }
+
+  .instagram-page.home-page .save-info-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .instagram-page.home-page .link-type-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .instagram-page.home-page .home-content {
+    padding: 42px 16px 0;
+  }
+
+  .instagram-page.home-page .home-section-heading {
+    margin-bottom: 20px;
+  }
+
+  .instagram-page.home-page .home-steps-grid {
+    margin-top: 42px;
+  }
+
+  .instagram-page.home-page .link-type-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .instagram-page.home-page .home-tools-grid {
+    gap: 10px;
+  }
+
+  .instagram-page.home-page .download-choice-card {
+    min-height: 190px;
+    flex-direction: column-reverse;
+    align-items: flex-start;
+    justify-content: space-between;
+    padding: 14px;
+  }
+
+  .instagram-page.home-page .choice-art {
+    width: 58px;
+    flex-basis: 48px;
+    align-self: flex-end;
+  }
+
+  .instagram-page.home-page .choice-copy h3 {
+    font-size: 0.93rem;
+  }
+
+  .instagram-page.home-page .choice-copy p {
+    font-size: 0.78rem;
+  }
+
+  .instagram-page.home-page .save-info-grid article {
+    padding: 19px 16px;
+  }
+}
+
+@media (max-width: 420px) {
+  .instagram-page.home-page .home-tools-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .instagram-page.home-page .download-choice-card {
+    min-height: 165px;
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .instagram-page.home-page .choice-art {
+    width: 72px;
+    flex-basis: 72px;
+  }
+
+  .instagram-page.home-page .choice-copy h3 {
+    font-size: 1rem;
+  }
+}
