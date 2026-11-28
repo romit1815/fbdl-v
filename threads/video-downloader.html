@@ -1,0 +1,423 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Threads Video Downloader – Download Threads Videos Online</title>
+    <meta
+      name="description"
+      content="Download available videos from Threads post links with a free online Threads video downloader. Preview the source file; quality and format depend on the post."
+    />
+    <link rel="canonical" href="https://fbviddl.com/threads/video-downloader" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="FBviddl" />
+    <meta property="og:title" content="Threads Video Downloader – Download Threads Videos" />
+    <meta
+      property="og:description"
+      content="Check supported threads.com and threads.net post links, preview available video, and download the file the source provides."
+    />
+    <meta property="og:url" content="https://fbviddl.com/threads/video-downloader" />
+    <meta property="og:image" content="https://fbviddl.com/assets/images/fbviddl-share.png" />
+    <meta property="og:image:alt" content="FBviddl Threads video downloader" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Threads Video Downloader – FBviddl" />
+    <meta
+      name="twitter:description"
+      content="Preview available video from a Threads post and download the source file. Resolution and format depend on what Threads provides."
+    />
+    <meta name="twitter:image" content="https://fbviddl.com/assets/images/fbviddl-share.png" />
+    <link rel="icon" type="image/svg+xml" href="/assets/images/fbviddl-mark.svg?v=20261125-simple-icon" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/threads/assets/css/style.css" />
+    <link rel="stylesheet" href="/threads/assets/css/fbviddl-overrides.css?v=20261125" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebApplication",
+            "name": "FBviddl Video Downloader",
+            "url": "https://fbviddl.com/threads/video-downloader",
+            "applicationCategory": "MultimediaApplication",
+            "operatingSystem": "All",
+            "description": "A browser-based Threads video downloader for previewing and saving video files that are publicly accessible from a post link.",
+            "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "How do I download videos from Threads?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Open the Threads video post, copy its link, paste it into the downloader, and select Download. Preview the available result and choose the file option shown. The post must be accessible without a Threads login."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can I download Threads videos in HD or MP4?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "The downloader lists the video variants it can retrieve. MP4 or an HD resolution is available only when Threads provides that format or quality; FBviddl cannot upscale or convert a video."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can I download Threads videos without signing in?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "You do not need a Threads account to use FBviddl, but the post and video must be publicly accessible to a signed-out visitor. Private or login-gated videos cannot be retrieved."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Why won't my Threads video download?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "The link may point to a profile instead of a video post, or the video may be private, deleted, login-gated, or its media link may have expired. Open the exact post, copy a fresh link, and retry."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can I download a video from a Threads /share/ link?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes, when the supported /share/ link resolves to a public video post that Threads makes accessible. Paste the share link and check the result; if it no longer resolves, copy a fresh link from the post."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can I save Threads videos on iPhone or Android?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. Open FBviddl in your mobile browser, paste the post link, and download an available video. Check the browser's Downloads list or your Files app; use your device's save or move option to put it in Photos or Gallery if available."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Does this Threads video downloader remove watermarks?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. FBviddl does not remove or alter watermarks. It returns the media file available from the source post."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can I download a video from a Threads carousel?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "If the carousel contains a video and Threads makes that video available, the downloader may show it as a result. Photo-only slides are not video files; use the Threads Image Downloader for those."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Why does the Threads video preview load but the download fail?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "The video's temporary media link may expire or become unavailable after preview. Open the original post, copy its current link, and resolve it again. A slow connection or a source restriction can also interrupt a download."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-W41DHLVD6E"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-W41DHLVD6E');
+    </script>
+  </head>
+  <body class="threads-page">
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="/" class="brand-link">
+          <img src="/assets/images/fbviddl-mark.svg?v=20261125-simple-icon" alt="FBviddl" width="30" height="30" />
+          <span>FBviddl</span>
+        </a>
+        <nav class="primary-nav" aria-label="Primary">
+          <a href="/threads/" class="nav-link">Home</a>
+          <a href="/threads/video-downloader" class="nav-link" aria-current="page">Video Downloader</a>
+          <a href="/threads/reels-downloader" class="nav-link">Reels Downloader</a>
+          <a href="/threads/image-downloader" class="nav-link">Image Downloader</a>
+          <a href="/threads/dp-downloader" class="nav-link">DP Downloader</a>
+          <a href="/threads/gif-downloader" class="nav-link">GIF Downloader</a>
+        </nav>
+        <button id="mobile-menu-btn" class="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+        </button>
+      </div>
+    </header>
+
+    <div id="mobile-drawer" class="mobile-drawer" aria-label="Mobile navigation">
+      <ul class="mobile-nav-list">
+        <li><a href="/threads/" class="mobile-nav-link">Home</a></li>
+        <li><a href="/threads/video-downloader" class="mobile-nav-link" aria-current="page">Video Downloader</a></li>
+        <li><a href="/threads/reels-downloader" class="mobile-nav-link">Reels Downloader</a></li>
+        <li><a href="/threads/image-downloader" class="mobile-nav-link">Image Downloader</a></li>
+        <li><a href="/threads/dp-downloader" class="mobile-nav-link">DP Downloader</a></li>
+        <li><a href="/threads/gif-downloader" class="mobile-nav-link">GIF Downloader</a></li>
+      </ul>
+    </div>
+
+    <main>
+      <section class="hero-section">
+        <div class="container">
+          <div class="hero-header">
+            <h1 class="hero-title">Threads Video Downloader</h1>
+            <p class="hero-subtitle">
+              Download an available video from a Threads post link. Format and quality depend on the source.
+            </p>
+          </div>
+
+          <div class="downloader-shell">
+            <form id="downloader-form" class="composer-form" data-tool="video" novalidate>
+              <div class="composer-row">
+                <div class="input-wrap">
+                  <label for="threads-url-input" class="sr-only">Threads video URL</label>
+                  <input
+                    id="threads-url-input"
+                    class="url-input"
+                    type="url"
+                    inputmode="url"
+                    autocomplete="off"
+                    spellcheck="false"
+                    placeholder="Paste your Threads link here (threads.com or threads.net)"
+                    required
+                  />
+                  <button id="clear-btn" class="clear-btn" type="button" aria-label="Clear URL" hidden>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12" /></svg>
+                  </button>
+                </div>
+                <div class="composer-actions">
+                  <button id="paste-btn" class="btn btn-secondary" type="button">Paste</button>
+                  <button id="submit-btn" class="btn btn-primary" type="submit">Download</button>
+                </div>
+              </div>
+            </form>
+            <p class="composer-meta">
+              <span>Video preview</span><span class="meta-sep" aria-hidden="true">·</span>
+              <span>Source formats and quality</span><span class="meta-sep" aria-hidden="true">·</span>
+              <span>threads.com &amp; threads.net links</span>
+            </p>
+            <div id="result-region" class="result-region" hidden></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="page-section">
+        <div class="container">
+          <h2 class="section-heading">How to download videos from Threads</h2>
+          <p class="section-lead">
+            You can download a Threads video from its post link without installing an app. The page checks whether it can reach a video stream, then shows a preview and the file options available for that post.
+          </p>
+          <ol class="steps-list">
+            <li class="step-item">
+              <div class="step-num">01. Copy the post link</div>
+              <h3 class="step-title">Open the video on Threads</h3>
+              <p class="step-body">Open the specific post that contains the video. Select Share, then Copy link. Use the post URL rather than a profile, feed, or search page.</p>
+            </li>
+            <li class="step-item">
+              <div class="step-num">02. Check the video</div>
+              <h3 class="step-title">Paste the link and preview</h3>
+              <p class="step-body">Paste the Threads URL in the box and select Download. If the post is accessible and contains a video, review its preview and the format or resolution details returned.</p>
+            </li>
+            <li class="step-item">
+              <div class="step-num">03. Save the file</div>
+              <h3 class="step-title">Choose an available download</h3>
+              <p class="step-body">Use the result’s download button. Your browser handles the file; check its Downloads list or Downloads folder if it does not open automatically.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="page-section">
+        <div class="container container--narrow">
+          <h2 class="section-heading">Use the link to the Threads video post</h2>
+          <p class="section-lead">A Threads post video downloader needs a URL that identifies one post. Copy the link from the post’s Share menu whenever possible.</p>
+          <div class="prose-content">
+            <h3>Threads.com and Threads.net links</h3>
+            <p>Paste a supported HTTPS post link from <code>threads.com</code> or the legacy <code>threads.net</code> domain. Supported <code>/share/</code> and <code>/t/</code> links can work when they resolve to an accessible video post. A profile URL or feed does not point to one specific video.</p>
+            <h3>Video posts and mixed carousels</h3>
+            <p>If a post contains a video, the page checks for a video file it can retrieve. For a carousel with video and photo slides, only media the source exposes can be returned. Use the Threads Image Downloader for a post containing photos only.</p>
+            <h3>MP4, HD, and available quality</h3>
+            <p>FBviddl lists the video variants it can access. An MP4 file, HD option, or higher resolution appears only when Threads provides it for that post. The downloader does not convert files, upscale video, or guarantee a particular resolution.</p>
+            <h3>Watermarks and original content</h3>
+            <p>This Threads video saver does not remove or alter watermarks. It provides the media file available from the source. Downloading a public post does not grant permission to repost or reuse the creator’s video; get permission when you plan to use someone else’s work.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="page-section">
+        <div class="container container--narrow">
+          <h2 class="section-heading">Download Threads videos on iPhone, Android, or PC</h2>
+          <p class="section-lead">The Threads video downloader runs in a browser, so you can use the same post link on a phone or computer.</p>
+          <div class="prose-content">
+            <h3>On iPhone or Android</h3>
+            <p>Copy the Threads video link, open FBviddl in your mobile browser, and submit the link. Preview the result and tap its download button. The browser or operating system decides where the file is saved; check Downloads or the Files app. If you want it in Photos or your gallery, use your device’s save or move option.</p>
+            <h3>On a PC or Mac</h3>
+            <p>Copy the post URL and open this page in your browser. After the video result appears, select Download and look in the browser’s Downloads list or your configured download folder.</p>
+            <p>You do not need to install a downloader app or provide your Threads password to FBviddl. Threads must still make the post and its video available without signing in; private and login-only posts cannot be fetched.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="page-section">
+        <div class="container container--narrow">
+          <h2 class="section-heading">If a Threads video will not download</h2>
+          <div class="prose-content">
+            <h3>Make sure the link is for a video post</h3>
+            <p>Open the individual post and copy its URL. A profile, feed, or text-only post does not identify a video. If the post contains only photos, use the Threads Image Downloader.</p>
+            <h3>Check whether the post is public</h3>
+            <p>If Threads shows a login prompt, says the post is unavailable, or the account is private, FBviddl cannot access the video. It does not use your Threads session or bypass audience settings.</p>
+            <h3>Copy a fresh link and retry</h3>
+            <p>A post may have been deleted or its share link may have expired. Return to the original post, copy its current link, and submit it again. If the preview loads but the download fails, the media address may have expired between those steps.</p>
+            <h3>Remember that HD depends on the source</h3>
+            <p>A Threads video downloader can only offer files the post makes available. If the source exposes one low-resolution stream, there may be no HD or 1080p option to select.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="page-section">
+        <div class="container container--narrow">
+          <h2 class="section-heading">Threads video downloader FAQs</h2>
+          <div class="faq-list">
+            <details class="faq-item">
+              <summary class="faq-summary">
+                <span>How do I download videos from Threads?</span>
+                <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg>
+              </summary>
+              <p class="faq-answer">
+                Open the Threads post that contains the video, copy its link, and paste it into this page. Select Download, preview the result, then choose the file option shown. The post and video must be accessible without signing in.
+              </p>
+            </details>
+            <details class="faq-item">
+              <summary class="faq-summary">
+                <span>Can I download Threads videos without signing in?</span>
+                <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg>
+              </summary>
+              <p class="faq-answer">
+                You do not need a Threads account or app to use FBviddl. However, the post itself must be publicly accessible to a signed-out visitor. Private posts and videos that require a login cannot be downloaded here.
+              </p>
+            </details>
+            <details class="faq-item">
+              <summary class="faq-summary">
+                <span>Can I download Threads videos in HD or MP4?</span>
+                <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg>
+              </summary>
+              <p class="faq-answer">
+                The downloader shows video variants it can retrieve. MP4 or HD is available only when Threads provides that format or resolution for the post. FBviddl cannot convert a file or upscale a lower-quality source.
+              </p>
+            </details>
+            <details class="faq-item">
+              <summary class="faq-summary">
+                <span>Why won't my Threads video download?</span>
+                <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg>
+              </summary>
+              <p class="faq-answer">
+                Check that you copied the video post itself, not a profile or feed. The post may also be private, deleted, login-gated, or its media link may have expired. Open the post again, copy a fresh link, and retry. If the post contains only photos, use the Threads Image Downloader.
+              </p>
+            </details>
+            <details class="faq-item">
+              <summary class="faq-summary">
+                <span>Can I download a video from a Threads /share/ link?</span>
+                <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg>
+              </summary>
+              <p class="faq-answer">Yes, when the supported /share/ link resolves to a public video post that Threads makes accessible. Paste the share link and check the result; if it no longer resolves, copy a fresh link from the post.</p>
+            </details>
+            <details class="faq-item">
+              <summary class="faq-summary">
+                <span>Can I save Threads videos on iPhone or Android?</span>
+                <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg>
+              </summary>
+              <p class="faq-answer">Yes. Open FBviddl in your mobile browser, paste the post link, and download an available video. Check the browser’s Downloads list or your Files app; use your device’s save or move option to put it in Photos or Gallery if available.</p>
+            </details>
+            <details class="faq-item">
+              <summary class="faq-summary">
+                <span>Does this Threads video downloader remove watermarks?</span>
+                <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg>
+              </summary>
+              <p class="faq-answer">No. FBviddl does not remove or alter watermarks. It returns the media file available from the source post.</p>
+            </details>
+            <details class="faq-item">
+              <summary class="faq-summary">
+                <span>Can I download a video from a Threads carousel?</span>
+                <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg>
+              </summary>
+              <p class="faq-answer">If the carousel contains a video and Threads makes that video available, the downloader may show it as a result. Photo-only slides are not video files; use the Threads Image Downloader for those.</p>
+            </details>
+            <details class="faq-item">
+              <summary class="faq-summary">
+                <span>Why does the Threads video preview load but the download fail?</span>
+                <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg>
+              </summary>
+              <p class="faq-answer">The video’s temporary media link may expire or become unavailable after preview. Open the original post, copy its current link, and resolve it again. A slow connection or a source restriction can also interrupt a download.</p>
+            </details>
+          </div>
+          <div style="margin-top: 32px;">
+            <h3 class="footer-col-title">Explore other FBviddl tools</h3>
+            <div class="related-links">
+              <a href="/threads/reels-downloader" class="related-link">Threads Reels Downloader</a>
+              <a href="/threads/image-downloader" class="related-link">Threads Image Downloader</a>
+              <a href="/threads/dp-downloader" class="related-link">Threads DP Downloader</a>
+              <a href="/threads/gif-downloader" class="related-link">Threads GIF Downloader</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <a href="/" class="brand-link">
+              <img src="/assets/images/fbviddl-mark.svg?v=20261125-simple-icon" alt="FBviddl" width="28" height="28" />
+              <span>FBviddl</span>
+            </a>
+            <p class="footer-desc">
+              Independent third-party utility for publicly accessible Threads media. Not affiliated with or endorsed by Threads or Meta Platforms, Inc.
+            </p>
+          </div>
+          <div>
+            <h2 class="footer-col-title">Tools</h2>
+            <ul class="footer-links">
+              <li><a href="/threads/video-downloader">Video Downloader</a></li>
+              <li><a href="/threads/reels-downloader">Reels Downloader</a></li>
+              <li><a href="/threads/image-downloader">Image Downloader</a></li>
+              <li><a href="/threads/dp-downloader">Profile Picture Downloader</a></li>
+              <li><a href="/threads/dp-downloader">DP Downloader</a></li>
+              <li><a href="/threads/gif-downloader">GIF Downloader</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="footer-col-title">Information</h2>
+            <ul class="footer-links">
+              <li><a href="/about">About</a></li>
+              <li><a href="/contact">Contact</a></li>
+              <li><a href="/privacy-policy">Privacy Policy</a></li>
+              <li><a href="/terms">Terms of Service</a></li>
+              <li><a href="/disclaimer">Disclaimer</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>FBviddl — Independent public Threads media utility.</span>
+          <span>Not affiliated with or endorsed by Threads or Meta Platforms, Inc.</span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="/threads/assets/js/app.js" defer></script>
+    <script src="/threads/assets/js/config.js?v=20261125-worker" defer></script>
+    <script src="/threads/assets/js/downloader.js" defer></script>
+  </body>
+</html>

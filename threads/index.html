@@ -1,1 +1,367 @@
-a
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Threads Downloader – Download Videos, Photos, DP &amp; GIFs</title>
+    <meta
+      name="description"
+      content="Download public Threads videos, photos, Reels, profile pictures, and GIFs by post or profile link. Free browser-based tool; no app needed."
+    />
+    <link rel="canonical" href="https://fbviddl.com/threads/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="FBviddl" />
+    <meta property="og:title" content="Threads Downloader – Download Videos, Photos &amp; GIFs | FBviddl" />
+    <meta
+      property="og:description"
+      content="Use this Threads downloader to save available videos, photos, carousel images, profile pictures, and GIFs from a Threads post link. No app needed."
+    />
+    <meta property="og:url" content="https://fbviddl.com/threads/" />
+    <meta property="og:image" content="https://fbviddl.com/assets/images/fbviddl-share.png" />
+    <meta property="og:image:alt" content="FBviddl Threads media downloader" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Threads Downloader – Download Videos, Photos &amp; GIFs | FBviddl" />
+    <meta
+      name="twitter:description"
+      content="Download public Threads videos, photos, Reels, profile pictures, and GIFs by post or profile link. Free browser-based tool; no app needed."
+    />
+    <meta name="twitter:image" content="https://fbviddl.com/assets/images/fbviddl-share.png" />
+    <link rel="icon" type="image/svg+xml" href="/assets/images/fbviddl-mark.svg?v=20261125-simple-icon" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/threads/assets/css/style.css" />
+    <link rel="stylesheet" href="/assets/css/style.css?v=20261126-home-layout" />
+    <link rel="stylesheet" href="/threads/assets/css/fbviddl-overrides.css?v=20261127-facebook-home-layout" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebApplication",
+            "name": "FBviddl",
+            "url": "https://fbviddl.com/threads/",
+            "applicationCategory": "MultimediaApplication",
+            "operatingSystem": "All",
+            "description": "A browser-based Threads downloader for available videos, photos, carousel images, profile pictures, and GIFs from supported post links.",
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            }
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "What Threads links can I use with the downloader?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Use a supported HTTPS link to an individual post from threads.com or threads.net. Supported www links and /share/ or /t/ short links can also work when they resolve to an accessible post."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How do I download a video from Threads?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Open the Threads post with the video, copy its link, and enter it in the downloader. Review the available result and choose Download. The post and its media must still be accessible. FBviddl does not require a Threads sign-in, but it cannot access login-gated posts."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can I download Threads photos and carousel images?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes, when the post's photos are accessible. Enter the link to the individual image post; carousel slides appear only when Threads makes them available."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can I download media from a private Threads profile?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. FBviddl cannot retrieve content behind private-account restrictions, login requirements, or other access controls."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Why won't my Threads video or photo link load?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "The link may point to a profile or feed instead of a specific post, or the post may be private, deleted, login-gated, or shared with an expired link. Open the original post, copy its current URL, and try again."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can I download Threads videos in HD or MP4?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "The result uses the video format and quality Threads makes available for that post. MP4 may be returned when it is the source format, but a particular resolution such as HD is not guaranteed and the downloader cannot upscale a video."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-W41DHLVD6E"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-W41DHLVD6E');
+    </script>
+  </head>
+  <body class="threads-page home-page">
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="/" class="brand-link">
+            <img src="/assets/images/fbviddl-mark.svg?v=20261125-simple-icon" alt="" class="brand-logo" width="30" height="30" />
+          <span>FBviddl</span>
+        </a>
+        <nav class="primary-nav" aria-label="Primary navigation">
+          <a href="/threads/" class="nav-link active" aria-current="page">Home</a>
+          <a href="/threads/video-downloader" class="nav-link">Video Downloader</a>
+          <a href="/threads/reels-downloader" class="nav-link">Reels Downloader</a>
+          <a href="/threads/image-downloader" class="nav-link">Image Downloader</a>
+          <a href="/threads/dp-downloader" class="nav-link">DP Downloader</a>
+          <a href="/threads/gif-downloader" class="nav-link">GIF Downloader</a>
+        </nav>
+        <button
+          id="mobile-menu-btn"
+          class="mobile-menu-btn"
+          type="button"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <path d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <div id="mobile-drawer" class="mobile-drawer" aria-label="Mobile navigation">
+      <ul class="mobile-nav-list">
+        <li><a href="/threads/" class="mobile-nav-link" aria-current="page">Home</a></li>
+        <li><a href="/threads/video-downloader" class="mobile-nav-link">Video Downloader</a></li>
+        <li><a href="/threads/reels-downloader" class="mobile-nav-link">Reels Downloader</a></li>
+        <li><a href="/threads/image-downloader" class="mobile-nav-link">Image Downloader</a></li>
+        <li><a href="/threads/dp-downloader" class="mobile-nav-link">DP Downloader</a></li>
+        <li><a href="/threads/dp-downloader" class="mobile-nav-link">Profile Picture Downloader</a></li>
+        <li><a href="/threads/gif-downloader" class="mobile-nav-link">GIF Downloader</a></li>
+      </ul>
+    </div>
+
+    <main>
+      <section class="hero-section" aria-labelledby="hero-h1">
+        <div class="container">
+          <div class="hero-header">
+            <h1 id="hero-h1" class="hero-title"><span class="threads-title-accent hero-accent">Threads</span> Downloader</h1>
+            <p class="hero-subtitle hero-desc">
+              Download public Threads videos, photos, Reels, profile pictures, and GIFs from a post or profile link.
+            </p>
+          </div>
+
+          <div class="downloader-shell tool-card">
+            <form id="downloader-form" class="composer-form" data-tool="auto" novalidate>
+              <div class="composer-row">
+                <div class="input-wrap">
+                  <label for="threads-url-input" class="sr-only">Threads URL</label>
+                  <input
+                    id="threads-url-input"
+                    class="url-input"
+                    type="text"
+                    inputmode="url"
+                    autocomplete="off"
+                    spellcheck="false"
+                    placeholder="Paste your Threads link here (threads.com or threads.net)"
+                    required
+                  />
+                  <button id="clear-btn" class="clear-btn" type="button" aria-label="Clear URL" hidden>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                      <path d="M18 6 6 18M6 6l12 12" />
+                    </svg>
+                  </button>
+                </div>
+                <div class="composer-actions">
+                  <button id="paste-btn" class="btn btn-secondary" type="button">Paste</button>
+                  <button id="submit-btn" class="btn btn-primary" type="submit">Download</button>
+                </div>
+              </div>
+            </form>
+
+            <div id="result-region" class="result-region" hidden></div>
+          </div>
+        </div>
+      </section>
+      <div class="content-sections home-content">
+        <section class="home-steps" aria-labelledby="threads-steps-heading">
+          <div class="section-heading-row home-section-heading">
+            <h2 id="threads-steps-heading" class="section-title">How to Download from <span class="home-accent">Threads</span></h2>
+            <p class="section-meta">To download from Threads, start with the individual post or profile link that contains the media.</p>
+          </div>
+          <ol class="steps-grid home-steps-grid">
+            <li>
+              <span class="step-number tabular-nums">1</span>
+              <h3 class="step-title"><span class="home-accent">Copy</span> the Threads Link</h3>
+              <p class="step-desc">Open the post with the video, photo, or animation. Copy its link from Share; supported /share/ and /t/ links work too.</p>
+              <div class="step-visual" aria-hidden="true"><div class="mock-window"><div class="mock-window-top"><i></i><i></i><i></i></div><div class="mock-address"><span>↗</span> threads.com/@name/post/...</div><span class="mock-copy">▢ &nbsp; Copy link</span></div></div>
+            </li>
+            <li>
+              <span class="step-number tabular-nums">2</span>
+              <h3 class="step-title"><span class="home-accent">Paste</span> the Link</h3>
+              <p class="step-desc">Paste the post URL into the Threads downloader. It checks the link and looks for media the post makes available.</p>
+              <div class="step-visual" aria-hidden="true"><div class="mock-download"><div class="mock-download-brand"><span>↧</span> FBviddl <b>•••</b></div><div class="mock-download-input">threads.com/share/...</div><div class="mock-download-button">Check link</div></div></div>
+            </li>
+            <li>
+              <span class="step-number tabular-nums">3</span>
+              <h3 class="step-title"><span class="home-accent">Preview</span> and Save</h3>
+              <p class="step-desc">Check the preview and available format, then download the video or image to your device. Returned formats depend on the source.</p>
+              <div class="step-visual" aria-hidden="true"><div class="mock-file"><div class="mock-landscape"><span>▶</span></div><b>Ready to save</b><span class="mock-save-check">↓</span></div></div>
+            </li>
+          </ol>
+        </section>
+
+        <section class="home-expect" aria-labelledby="threads-checks-heading">
+          <div class="section-heading-row home-section-heading"><h2 id="threads-checks-heading" class="section-title">What You Can Download from a Threads Link</h2><p class="section-meta">Available media depends on the original post and what Threads makes accessible.</p></div>
+          <div class="expect-grid">
+            <article class="expect-card"><span class="expect-icon" aria-hidden="true">↗</span><h3>Threads video downloader</h3><p>Check a post for an available video stream and save the returned file when the post can be accessed.</p></article>
+            <article class="expect-card"><span class="expect-icon" aria-hidden="true">✓</span><h3>Threads Reels download</h3><p>Use the video post link to check for a short vertical clip. The tool does not invent a higher quality than the source.</p></article>
+            <article class="expect-card"><span class="expect-icon" aria-hidden="true">▦</span><h3>Photos and carousels</h3><p>Open an image post to find available photos. Carousel slides appear only when Threads exposes them.</p></article>
+            <article class="expect-card"><span class="expect-icon" aria-hidden="true">◇</span><h3>Profile pictures</h3><p>A public profile link may return its picture. Private or login-only profile media cannot be fetched.</p></article>
+            <article class="expect-card"><span class="expect-icon" aria-hidden="true">⌁</span><h3>GIF and animation posts</h3><p>Animations can be delivered as MP4 instead of GIF; the download keeps the format available from Threads.</p></article>
+          </div>
+        </section>
+
+        <section class="home-tools" aria-labelledby="threads-tools-heading">
+          <div class="section-heading-row home-section-heading">
+            <h2 id="threads-tools-heading" class="section-title">Choose a Threads Downloader</h2>
+            <p class="section-meta">Choose a dedicated Threads video, Reels, image, profile picture, or GIF downloader page for more specific help.</p>
+          </div>
+          <div class="tools-grid home-tools-grid threads-tools-grid">
+            <a href="/threads/video-downloader" class="download-choice-card choice-video">
+              <div class="choice-copy"><h3>Threads Video Downloader</h3><p>Check a Threads video link, preview the result, and save the available video file.</p><span class="tool-link-cta">Open Video Downloader <b aria-hidden="true">→</b></span></div>
+              <span class="choice-art" aria-hidden="true"><svg viewBox="0 0 88 66"><rect x="3" y="4" width="82" height="58" rx="11" fill="#e9f3ff"/><rect x="12" y="12" width="64" height="42" rx="7" fill="#fff"/><path d="m37 23 18 11-18 11z" fill="#1877f2"/></svg></span>
+            </a>
+            <a href="/threads/reels-downloader" class="download-choice-card choice-reels">
+              <div class="choice-copy"><h3>Threads Reels Downloader</h3><p>Use a short video post link to check for a downloadable vertical clip.</p><span class="tool-link-cta">Open Reels Downloader <b aria-hidden="true">→</b></span></div>
+              <span class="choice-art" aria-hidden="true"><svg viewBox="0 0 88 66"><rect x="24" y="4" width="40" height="58" rx="10" fill="#e9f3ff"/><rect x="31" y="11" width="26" height="44" rx="6" fill="#fff"/><path d="m40 25 11 8-11 8z" fill="#1877f2"/></svg></span>
+            </a>
+            <a href="/threads/image-downloader" class="download-choice-card choice-image">
+              <div class="choice-copy"><h3>Threads Image Downloader</h3><p>Find available photos in an image post or carousel and download them to your device.</p><span class="tool-link-cta">Open Image Downloader <b aria-hidden="true">→</b></span></div>
+              <span class="choice-art" aria-hidden="true"><svg viewBox="0 0 88 66"><rect x="4" y="4" width="80" height="58" rx="11" fill="#f1f7ff"/><rect x="14" y="11" width="60" height="44" rx="6" fill="#fff"/><circle cx="30" cy="24" r="6" fill="#a9d1ff"/><path d="m17 49 18-17 12 11 8-7 19 16H17Z" fill="#65ad83"/></svg></span>
+            </a>
+            <a href="/threads/dp-downloader" class="download-choice-card choice-profile">
+              <div class="choice-copy"><h3>Threads Profile Picture Downloader</h3><p>Check a public Threads profile for an available profile picture to save.</p><span class="tool-link-cta">Open DP Downloader <b aria-hidden="true">→</b></span></div>
+              <span class="choice-art" aria-hidden="true"><svg viewBox="0 0 88 66"><circle cx="44" cy="33" r="29" fill="#e9f3ff"/><circle cx="44" cy="25" r="10" fill="#1877f2"/><path d="M24 54c2-11 9-16 20-16s18 5 20 16" fill="#1877f2"/></svg></span>
+            </a>
+            <a href="/threads/gif-downloader" class="download-choice-card choice-gif">
+              <div class="choice-copy"><h3>Threads GIF Downloader</h3><p>Check an animated post and download the format the source actually provides.</p><span class="tool-link-cta">Open GIF Downloader <b aria-hidden="true">→</b></span></div>
+              <span class="choice-art" aria-hidden="true"><svg viewBox="0 0 88 66"><rect x="9" y="7" width="70" height="52" rx="12" fill="#eff6ff"/><rect x="17" y="14" width="54" height="38" rx="8" fill="#fff"/><text x="44" y="41" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#1877f2">GIF</text></svg></span>
+            </a>
+          </div>
+        </section>
+
+        <section class="home-save-info" aria-labelledby="threads-links-heading">
+          <div class="section-heading-row home-section-heading">
+            <h2 id="threads-links-heading" class="section-title">Which Threads Links Work?</h2>
+            <p class="section-meta">Use a direct post URL for a specific video or image. A profile feed or search page does not identify one item to download.</p>
+          </div>
+          <div class="save-info-grid link-type-grid">
+            <article><h3>Post URLs</h3><p>Copy the link to the exact post, for example <code>threads.com/@name/post/…</code>. Supported older <code>threads.net</code> post links work as well.</p><a href="/threads/video-downloader">Download a Threads video <span aria-hidden="true">→</span></a></article>
+            <article><h3>Share and short links</h3><p>Paste a supported <code>/share/</code> or <code>/t/</code> link. If the redirect is valid and the post is still accessible, FBviddl can resolve it to the original post.</p><a href="/threads/reels-downloader">Open the Reels downloader <span aria-hidden="true">→</span></a></article>
+            <article><h3>Image posts and carousels</h3><p>Use the URL for a specific image post to check its photos. If a carousel has several slides, only images available from the source can be returned.</p><a href="/threads/image-downloader">Download Threads photos <span aria-hidden="true">→</span></a></article>
+            <article><h3>Profile links</h3><p>A public profile URL can be checked for its profile picture. A post URL is needed to identify a particular video or image; private content stays inaccessible.</p><a href="/threads/dp-downloader">Open the profile picture downloader <span aria-hidden="true">→</span></a></article>
+          </div>
+        </section>
+
+        <section class="home-save-info" aria-labelledby="threads-process-heading">
+          <div class="section-heading-row home-section-heading">
+            <h2 id="threads-process-heading" class="section-title">How the Threads Downloader Handles a Link</h2>
+            <p class="section-meta">The result depends on the post and media Threads makes available to the service.</p>
+          </div>
+          <div class="save-info-grid">
+            <article><h3>1. Check the link</h3><p>FBviddl accepts supported HTTPS links from threads.com and threads.net, including supported share and short URLs.</p></article>
+            <article><h3>2. Look for available media</h3><p>The service checks the linked post for a video, image, carousel slide, profile picture, or animation it can access.</p></article>
+            <article><h3>3. Review and save</h3><p>Preview the returned item and format before downloading. Resolution and file type depend on what Threads provides.</p></article>
+          </div>
+          <p class="save-info-note">A public link only means the post can be viewed; it does not give permission to repost or reuse the creator’s work. Download your own media or get the creator’s permission first.</p>
+        </section>
+
+        <section class="home-tips" aria-labelledby="threads-tips-heading">
+          <h2 id="threads-tips-heading" class="section-title">If a Threads Link Won’t Load</h2>
+          <div class="tip-copy">
+            <h3>Copy a link to one post</h3><p>Open the specific Threads post with the video, photo, or animation and copy its URL from the Share menu or address bar. A profile page, feed, search result, or Threads home link does not identify a particular media item. For a profile picture, use the profile link on the dedicated profile picture page.</p>
+            <h3>Check that the post is still accessible</h3><p>If the original post is deleted, restricted, or only visible after signing in, the downloader cannot retrieve its media. Open the link in Threads: if you see an unavailable-post message or a login prompt, the source is not accessible to the tool.</p>
+            <h3>Replace expired or stale share links</h3><p>A saved /share/ or /t/ URL may no longer resolve after the post or its share link changes. Return to the original post, copy the current link again, and submit that fresh URL. Avoid copying a shortened link from an old message when a current post link is available.</p>
+            <h3>Understand the returned format and quality</h3><p>The downloader can only offer media Threads exposes for that post. It cannot restore removed content or upscale a low-resolution video. Some animations are delivered as MP4 rather than GIF, and a carousel may not expose every slide.</p>
+            <h3>Download and reuse responsibly</h3><p>Save your own posts or media you have permission to keep. Public visibility does not transfer copyright or grant permission to repost, edit, or use someone else’s photos, videos, or audio. Ask the creator before reusing their work.</p>
+          </div>
+        </section>
+
+        <section class="home-faq" aria-labelledby="threads-faq-heading">
+          <div class="section-heading-row home-section-heading"><h2 id="threads-faq-heading" class="section-title">Questions About Threads Downloads</h2><p class="section-meta">Link formats, access limits, and supported media.</p></div>
+          <div class="faq-list">
+            <details class="faq-item"><summary class="faq-summary"><span>What Threads links can I use with the downloader?</span><svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></summary><p class="faq-answer">Use a supported HTTPS link to an individual post from threads.com or threads.net. Supported www links and /share/ or /t/ short links can work when they resolve to an accessible post.</p></details>
+            <details class="faq-item"><summary class="faq-summary"><span>How do I download a video from Threads?</span><svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></summary><p class="faq-answer">Open the Threads post with the video, copy its link, and enter it in the downloader. Review the available result and choose Download. The post and its media must still be accessible. FBviddl does not require a Threads sign-in, but it cannot access login-gated posts.</p></details>
+            <details class="faq-item"><summary class="faq-summary"><span>Can I download Threads photos and carousel images?</span><svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></summary><p class="faq-answer">Yes, when the post's photos are accessible. Enter the link to the individual image post; carousel slides appear only when Threads makes them available.</p></details>
+            <details class="faq-item"><summary class="faq-summary"><span>Can I download media from a private Threads profile?</span><svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></summary><p class="faq-answer">No. FBviddl cannot retrieve content behind private-account restrictions, login requirements, or other access controls.</p></details>
+            <details class="faq-item"><summary class="faq-summary"><span>Why won't my Threads video or photo link load?</span><svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></summary><p class="faq-answer">The link may point to a profile or feed instead of a specific post, or the post may be private, deleted, login-gated, or shared with an expired link. Open the original post, copy its current URL, and try again.</p></details>
+            <details class="faq-item"><summary class="faq-summary"><span>Can I download Threads videos in HD or MP4?</span><svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></summary><p class="faq-answer">The result uses the video format and quality Threads makes available for that post. MP4 may be returned when it is the source format, but a particular resolution such as HD is not guaranteed and the downloader cannot upscale a video.</p></details>
+          </div>
+        </section>
+      </div></main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <a href="/" class="brand-link">
+              <img src="/assets/images/fbviddl-mark.svg?v=20261125-simple-icon" alt="FBviddl" width="28" height="28" />
+              <span>FBviddl</span>
+            </a>
+            <p class="footer-desc">
+              Fast, privacy-respecting downloader for publicly accessible Threads videos, Reels, images, profile pictures, and GIFs. Independent third-party service not affiliated with Threads or Meta.
+            </p>
+          </div>
+          <div>
+            <h2 class="footer-heading">Tools</h2>
+            <ul class="footer-links">
+              <li><a href="/threads/video-downloader">Video Downloader</a></li>
+              <li><a href="/threads/reels-downloader">Reels Downloader</a></li>
+              <li><a href="/threads/image-downloader">Image Downloader</a></li>
+              <li><a href="/threads/dp-downloader">Profile Picture Downloader</a></li>
+              <li><a href="/threads/dp-downloader">DP Downloader</a></li>
+              <li><a href="/threads/gif-downloader">GIF Downloader</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="footer-heading">Information</h2>
+            <ul class="footer-links">
+              <li><a href="/about">About</a></li>
+              <li><a href="/contact">Contact</a></li>
+              <li><a href="/privacy-policy">Privacy Policy</a></li>
+              <li><a href="/terms">Terms of Service</a></li>
+              <li><a href="/disclaimer">Disclaimer</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>FBviddl — Independent public Threads media utility.</span>
+          <span>Not affiliated with or endorsed by Threads or Meta Platforms, Inc.</span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="/threads/assets/js/app.js" defer></script>
+    <script src="/threads/assets/js/config.js?v=20261125-worker" defer></script>
+    <script src="/threads/assets/js/downloader.js" defer></script>
+  </body>
+</html>
