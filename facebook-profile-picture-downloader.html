@@ -1,0 +1,379 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Facebook DP Downloader — View & Download Profile Picture</title>
+    <meta
+      name="description"
+      content="Look up a Facebook profile picture by username or link. Preview its dimensions and download the image Facebook provides, without installing an app."
+    />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://fbviddl.com/facebook-profile-picture-downloader" />
+    <link rel="icon" type="image/svg+xml" href="/assets/images/fbviddl-mark.svg?v=20261125-simple-icon" />
+    <meta name="theme-color" content="#1877F2" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="FBviddl" />
+    <meta property="og:title" content="Facebook DP Downloader — View & Download Profile Picture" />
+    <meta
+      property="og:description"
+      content="Look up a Facebook profile picture by username or link, preview its dimensions, and download the image Facebook provides."
+    />
+    <meta property="og:url" content="https://fbviddl.com/facebook-profile-picture-downloader" />
+    <meta property="og:image" content="https://fbviddl.com/assets/images/fbviddl-share.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="FBviddl Facebook Profile Picture Downloader" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Facebook DP & Profile Picture Downloader | FBviddl" />
+    <meta
+      name="twitter:description"
+      content="Look up a Facebook profile picture by username or link, preview its dimensions, and download the image Facebook provides."
+    />
+    <meta name="twitter:image" content="https://fbviddl.com/assets/images/fbviddl-share.png" />
+    <meta name="twitter:image:alt" content="FBviddl Facebook Profile Picture Downloader" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/assets/css/style.css?v=20261126-profile-page-layout" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebApplication",
+            "name": "FBviddl — Facebook Profile Picture Downloader",
+            "url": "https://fbviddl.com/facebook-profile-picture-downloader",
+            "description": "Look up a Facebook profile picture by username or link. Preview its dimensions and download the image Facebook provides, without installing an app.",
+            "applicationCategory": "MultimediaApplication",
+            "operatingSystem": "All",
+            "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+          }
+        ]
+      }
+    </script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-W41DHLVD6E"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-W41DHLVD6E');
+    </script>
+  </head>
+  <body class="home-page downloader-page simple-tool-page">
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="/" class="brand-link" aria-label="FBviddl Home">
+          <img src="/assets/images/fbviddl-mark.svg?v=20261125-simple-icon" alt="" class="brand-logo" width="28" height="28" />
+          <span>FBviddl</span>
+        </a>
+        <nav class="primary-nav" aria-label="Primary navigation">
+          <a href="/" class="nav-link">Home</a>
+          <a href="/facebook-video-downloader" class="nav-link">Video Downloader</a>
+          <a href="/facebook-reels-downloader" class="nav-link">Reels Downloader</a>
+          <a href="/facebook-mp3-downloader" class="nav-link">MP3 Downloader</a>
+          <a href="/facebook-image-downloader" class="nav-link">Image Downloader</a>
+          <a href="/facebook-profile-picture-downloader" class="nav-link active" aria-current="page">DP Downloader</a>
+          <a href="/about" class="nav-link">About</a>
+        </nav>
+        <div class="header-actions">
+         
+                  <button type="button" class="menu-toggle" id="mobile-menu-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          </button></div>
+      </div>
+      <nav id="mobile-nav-drawer" class="mobile-nav" aria-label="Mobile navigation">
+        <a href="/">Home</a>
+        <a href="/instagram/">Instagram Downloader</a>
+        <a href="/threads/">Threads Downloader</a>
+        <a href="/facebook-video-downloader">Video Downloader</a>
+        <a href="/facebook-reels-downloader">Reels Downloader</a>
+        <a href="/facebook-image-downloader">Image Downloader</a>
+        <a href="/facebook-profile-picture-downloader" class="active" aria-current="page">Profile Picture Downloader</a>
+        <a href="/about">About</a>
+      </nav>
+    </header>
+
+    <main>
+      <div class="container-narrow">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="/">Home</a>
+          <span aria-hidden="true">/</span>
+          <span class="current">Facebook DP Downloader</span>
+        </nav>
+      </div>
+
+      <section class="hero-section" aria-labelledby="hero-h1" data-fbviddl-tool data-mode="profile">
+        <div class="container-narrow">
+          <div class="hero-header">
+            <h1 id="hero-h1" class="hero-title"><span class="hero-accent">Facebook</span> DP Downloader</h1>
+            <p class="hero-desc">
+              View or download a Facebook profile picture by username or profile link, with available image dimensions.
+            </p>
+          </div>
+
+          <div class="tool-card">
+            <div class="tool-tabs" role="navigation" aria-label="Downloader tools">
+              <a href="/facebook-video-downloader" class="tool-tab">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="6" width="14" height="12" rx="2"/><polygon points="22 8 16 12 22 16 22 8"/></svg>
+                <span>Video</span>
+              </a>
+              <a href="/facebook-reels-downloader" class="tool-tab">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="2.18"/><line x1="7" y1="2" x2="7" y2="22"/><line x1="17" y1="2" x2="17" y2="22"/><line x1="2" y1="12" x2="22" y2="12"/></svg>
+                <span>Reels</span>
+              </a>
+              <a href="/facebook-image-downloader" class="tool-tab">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+                <span>Image</span>
+              </a>
+              <a href="/facebook-profile-picture-downloader" class="tool-tab active" aria-current="page">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="10" r="3"/><path d="M7 20.662V19a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v1.662"/></svg>
+                <span>Profile Picture</span>
+              </a>
+            </div>
+
+            <form id="fbviddl-form" novalidate>
+              <label for="fbviddl-url-input" class="sr-only">Facebook Profile URL or Username</label>
+              <div class="url-form-row">
+                <div class="url-input-wrap">
+                  <input
+                    id="fbviddl-url-input"
+                    class="url-input"
+                    type="text"
+                    inputmode="url"
+                    autocomplete="off"
+                    spellcheck="false"
+                    placeholder="https://www.facebook.com/NASA or NASA"
+                  />
+                  <div class="input-inline-actions">
+                    <button id="fbviddl-paste-btn" type="button" class="btn-inline" aria-label="Paste URL">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/></svg>
+                      <span>Paste</span>
+                    </button>
+                    <button id="fbviddl-clear-btn" type="button" class="btn-inline hidden" aria-label="Clear URL">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                      <span>Clear</span>
+                    </button>
+                  </div>
+                </div>
+                <button id="fbviddl-submit-btn" type="submit" class="btn-primary">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                  <span>Download</span>
+                </button>
+              </div>
+              <p id="fbviddl-clipboard-note" class="inline-status-note hidden" role="status"></p>
+              <div id="fbviddl-client-error" class="alert-box hidden" role="alert">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+                <span id="fbviddl-client-error-text"></span>
+              </div>
+            </form>
+
+          </div>
+
+          <div id="fbviddl-result" class="result-region"></div>
+        </div>
+      </section>
+
+      <div class="content-sections">
+        <section class="section-divider" aria-labelledby="profile-link-formats-heading">
+          <h2 id="profile-link-formats-heading" class="section-title">Facebook Profile Links You Can Enter</h2>
+          <p class="section-meta">To view or download a Facebook DP, paste its profile address or enter the profile’s username:</p>
+          <ul class="video-format-list">
+            <li><strong>Username link:</strong> <code>facebook.com/username</code> or <code>m.facebook.com/username</code>.</li>
+            <li><strong>Numeric profile link:</strong> <code>facebook.com/profile.php?id=...</code>.</li>
+            <li><strong>People link:</strong> <code>facebook.com/people/name/ID</code>.</li>
+            <li><strong>Username only:</strong> Enter a Page or profile name, such as <code>NASA</code>, without the Facebook URL.</li>
+          </ul>
+          <p class="video-format-note">This tool is for profile pictures and Page avatars. For photos in posts or albums, use the <a href="/facebook-image-downloader">Facebook Image Downloader</a>.</p>
+        </section>
+
+        <section class="section-divider" aria-labelledby="steps-heading">
+          <h2 id="steps-heading" class="section-title">How to Download a Facebook Profile Picture</h2>
+          <ol class="steps-grid home-steps-grid video-steps-grid">
+            <li>
+              <span class="step-number tabular-nums">1</span>
+              <h3 class="step-title">Enter a Profile Link or Username</h3>
+              <p class="step-desc">Paste the Facebook profile or Page address, or type its username into the box above.</p>
+              <div class="step-visual copy-visual" aria-hidden="true"><div class="mock-window"><div class="mock-window-top"><i></i><i></i><i></i></div><div class="mock-address"><span>↗</span> facebook.com/NASA</div><span class="mock-copy">▢ &nbsp; Copy profile link</span></div></div>
+            </li>
+            <li>
+              <span class="step-number tabular-nums">2</span>
+              <h3 class="step-title">Click Download</h3>
+              <p class="step-desc">FBviddl checks whether Facebook makes a profile image available and verifies its dimensions.</p>
+              <div class="step-visual paste-visual" aria-hidden="true"><div class="mock-download"><div class="mock-download-brand"><span>f</span> FBviddl <b>☰</b></div><div class="mock-download-input">facebook.com/NASA</div><div class="mock-download-button">Download</div></div></div>
+            </li>
+            <li>
+              <span class="step-number tabular-nums">3</span>
+              <h3 class="step-title">Preview and Save the Picture</h3>
+              <p class="step-desc">Check the image and its listed size, then download the file.</p>
+              <div class="step-visual save-visual" aria-hidden="true"><div class="mock-profile-card"><div class="mock-profile-avatar"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></div><b>Picture ready</b><span class="mock-save-check">✓</span></div></div>
+            </li>
+          </ol>
+        </section>
+
+        <section class="section-divider video-text-section" aria-labelledby="guide-heading">
+          <h2 id="guide-heading" class="section-title">Profile Picture Size and Quality</h2>
+          <p>When Facebook makes a profile photo available, FBviddl previews that image and reports the dimensions and format it can verify. This lets you view the returned profile picture and check its actual pixel size before downloading.</p>
+          <p>The full-size or HD option depends on the image file Facebook provides. A larger display or zoom does not add pixels, and FBviddl cannot recover detail removed by compression or promise the original upload. If the returned file is a small thumbnail, a higher-resolution copy may not be available to this page.</p>
+        </section>
+
+        <section class="section-divider video-text-section" aria-labelledby="device-heading">
+          <h2 id="device-heading" class="section-title">Save a Facebook Profile Photo on Android, iPhone, or PC</h2>
+          <p>This free Facebook DP viewer and downloader runs in a browser, so you do not need to install an app. Enter a profile URL or username, preview the image FBviddl finds, then choose Download Profile Picture.</p>
+          <p>On Android or iPhone, check the browser’s Downloads list or Files app after saving. Use your device’s save or share option to move the picture to your gallery or Photos if available. On a PC, look in the browser’s Downloads folder. The steps depend on your browser and device.</p>
+        </section>
+
+        <section class="section-divider video-text-section" aria-labelledby="access-heading">
+          <h2 id="access-heading" class="section-title">Why Some Profile Pictures Are Unavailable</h2>
+          <p>Pages and profiles can have different visibility settings. If Facebook requires you to sign in, or a personal account is locked or uses Profile Guard, its picture may not load here. FBviddl does not ask for your password or try to get around those settings.</p>
+        </section>
+
+        <section class="section-divider" aria-labelledby="profile-troubleshooting-heading">
+          <h2 id="profile-troubleshooting-heading" class="section-title">If a Facebook Profile Picture Won’t Load</h2>
+          <ol class="video-troubleshooting-list">
+            <li><strong>Check the username.</strong> Make sure it belongs to the profile or Page, not a display name that Facebook does not use in its URL.</li>
+            <li><strong>Try the full profile link.</strong> If entering a username does not work, open the profile in Facebook and copy its address.</li>
+            <li><strong>Check the link while signed out.</strong> If Facebook shows a login prompt or hides the picture, FBviddl cannot retrieve it.</li>
+            <li><strong>Know what this tool downloads.</strong> It saves profile pictures and Page avatars. Use the <a href="/facebook-image-downloader">Image Downloader</a> for photos in posts.</li>
+          </ol>
+        </section>
+
+        <section class="section-divider" aria-labelledby="faq-heading">
+          <h2 id="faq-heading" class="section-title">Facebook Profile Picture Downloader FAQs</h2>
+          <div class="faq-list">
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="true" aria-controls="pfaq-1">
+                <span>Can I use a Facebook username instead of a link?</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+              </button>
+              <div id="pfaq-1" class="faq-panel">
+                Yes. Enter the username by itself, or paste the profile URL. For example, you can type <code>NASA</code> or paste <code>facebook.com/NASA</code>.
+              </div>
+            </div>
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="pfaq-2">
+                <span>Why is a profile picture unavailable?</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+              </button>
+              <div id="pfaq-2" class="faq-panel hidden">
+                Facebook may hide the picture from signed-out visitors, especially on locked personal profiles. The profile may also have been removed or its picture may not be available from the link.
+              </div>
+            </div>
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="pfaq-3">
+                <span>Can I download a Facebook profile picture in HD or full size?</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+              </button>
+              <div id="pfaq-3" class="faq-panel hidden">
+                The size depends on the image Facebook provides. FBviddl shows the dimensions it can verify and saves that available file; it cannot create a higher-resolution or original-quality copy if Facebook does not provide one.
+              </div>
+            </div>
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="pfaq-4">
+                <span>Can I view or download a Facebook DP without login?</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+              </button>
+              <div id="pfaq-4" class="faq-panel hidden">
+                FBviddl does not ask for your Facebook password or require an FBviddl account. The picture must still load while signed out. Locked, login-only, or Profile Guard protected images may not be available.
+              </div>
+            </div>
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="pfaq-5">
+                <span>How do I save a Facebook profile picture to my gallery?</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+              </button>
+              <div id="pfaq-5" class="faq-panel hidden">
+                Download the image, then check your browser’s Downloads list or the Files app. On Android or iPhone, use the save or share option to add it to your gallery or Photos if available. Browser menus differ by device.
+              </div>
+            </div>
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="pfaq-6">
+                <span>Can I use the Facebook DP downloader without an app?</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+              </button>
+              <div id="pfaq-6" class="faq-panel hidden">
+                Yes. Open FBviddl in a browser on Android, iPhone, or computer. No separate downloader app is needed. Facebook still has to make the profile picture available without an account.
+              </div>
+            </div>
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="pfaq-7">
+                <span>Can I zoom in and view the profile picture at its original size?</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+              </button>
+              <div id="pfaq-7" class="faq-panel hidden">
+                FBviddl previews the image it can retrieve and displays verified pixel dimensions. Download that file to inspect it at its actual pixel size. The original upload is available only if Facebook provides it; zooming a smaller image does not increase its resolution.
+              </div>
+            </div>
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="pfaq-8">
+                <span>Why can’t I view a Facebook profile picture?</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+              </button>
+              <div id="pfaq-8" class="faq-panel hidden">
+                Check the username or paste the full profile link. The profile may be locked, require a Facebook sign-in, use Profile Guard, or have no image available to signed-out visitors. FBviddl cannot bypass those privacy settings.
+              </div>
+            </div>
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="pfaq-9">
+                <span>Can I save a photo from a Facebook post here?</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+              </button>
+              <div id="pfaq-9" class="faq-panel hidden">
+                This page is for profile pictures and Page avatars. For images in a post or album, use the <a href="/facebook-image-downloader">Facebook Image Downloader</a>.
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section-divider" aria-labelledby="related-heading">
+          <h2 id="related-heading" class="section-title">Other Facebook Downloaders</h2>
+          <p class="related-tool-links"><a href="/facebook-image-downloader">Facebook Image Downloader</a> <span aria-hidden="true">·</span> <a href="/facebook-video-downloader">Facebook Video Downloader</a></p>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <a href="/" class="brand-link">
+              <img src="/assets/images/fbviddl-mark.svg?v=20261125-simple-icon" alt="" width="24" height="24" />
+              <span>FBviddl</span>
+            </a>
+            <p class="footer-desc">
+              Free tool for saving Facebook videos, Reels, photos, and profile pictures.
+            </p>
+          </div>
+          <div>
+            <h2 class="footer-heading">Tools</h2>
+            <ul class="footer-links">
+              <li><a href="/instagram/">Instagram Downloader</a></li>
+              <li><a href="/threads/">Threads Downloader</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="footer-heading">Information</h2>
+            <ul class="footer-links">
+              <li><a href="/about">About</a></li>
+              <li><a href="/contact">Contact</a></li>
+              <li><a href="/privacy-policy">Privacy Policy</a></li>
+              <li><a href="/terms">Terms of Service</a></li>
+              <li><a href="/disclaimer">Disclaimer</a></li>
+            </ul>
+          </div>
+        </div>
+        <p class="footer-disclaimer">FBviddl is an independent third-party service and is not affiliated with Meta Platforms, Inc. Only download content you own or have permission to use.</p>
+        <div class="footer-bottom">
+          <p>© 2026 FBviddl. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="/assets/js/downloader.js" defer></script>
+    <script src="/assets/js/app.js" defer></script>
+  </body>
+</html>
