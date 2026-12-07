@@ -1772,3 +1772,20 @@ textarea {
   .info-page-article { padding-left: 16px; padding-right: 16px; }
   .info-prose-card { padding: 20px 18px; }
 }
+
+
+
+
+
+
+
+
+.ad-slot {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  margin: 16px auto;
+  text-align: center;
+  overflow: hidden;
+}
