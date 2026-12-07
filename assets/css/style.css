@@ -1781,11 +1781,19 @@ textarea {
 
 
 .ad-slot {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  width: 100%;
-  margin: 16px auto;
-  text-align: center;
-  overflow: hidden;
+    width: 100%;
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    text-align: center !important;
+    margin: 20px auto !important;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.ad-slot iframe {
+    display: block !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    max-width: 100%;
 }
